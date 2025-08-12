@@ -1,5 +1,4 @@
-# Codon Usage Classification - CAP6545 Final Project
-
+# Codon Usage Classification
 This project analyzes codon usage frequencies across species to classify their biological kingdoms using multiple machine learning approaches, including deep learning models. The work follows the CRISP-DM methodology and is part of the CAP6545 course.
 
 ## 📁 Project Structure
